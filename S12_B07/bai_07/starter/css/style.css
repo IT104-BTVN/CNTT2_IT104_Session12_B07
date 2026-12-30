@@ -120,8 +120,33 @@ main {
   gap: 24px;
 }
 
-/* Chân trang bốn cột */
+
+  /* Chân trang bốn cột */
 .site-footer {
   padding: 40px 24px 24px;
   color: #dbe7f0;
-  background-color:
+  background-color: #1c2a36;
+}
+
+/* Điểm ngắt 768px: 2 thẻ mỗi dòng, nhóm tìm kiếm và giỏ hàng xuống dòng riêng sát phải */
+@media (min-width: 768px) {
+  .product-card {
+    flex-basis: 40%;
+  }
+
+  .shop-tools {
+    flex-basis: 100%;
+    justify-content: flex-end;
+  }
+}
+
+/* Điểm ngắt 1024px: 4 thẻ mỗi dòng, phần đầu trang về lại 1 hàng */
+@media (min-width: 1024px) {
+  .product-card {
+    flex-basis: 20%;
+  }
+
+  .shop-tools {
+    flex-basis: auto;
+  }
+}
